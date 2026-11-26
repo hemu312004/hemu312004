@@ -1,38 +1,173 @@
 # Hey there 👋, I'm Hemanth Nag
-   Hemanth Nag Chopparapu ,B.Tech in Electronics and Communication Engineering (Honours) from KL University, passionate about FPGA development, VLSI design, and machine learning. Experienced in high-speed data transmission, real-time object detection, and satellite communication systems.
 
-**Hemanth Nag Chopparapu**
+### R&D / Product Development Engineer | FPGA & Embedded Systems | Electronics & Communication Engineering
 
-- 👀 **Interests**: VLSI, Web Development ,Machine Learning, FPGA Development
-- 💡 **Passionate about**: Exploring new techniques and staying updated with the latest trends in electronics and communication engineering.
-- 📊 **Objective**: To leverage my skills and knowledge to drive impactful innovations and advancements in technology.
-- 🌱 **Currently learning**: UVM, VHDL, Java DSA, and advanced hardware design
-- 🛠️ **Skills**: Proficient in Verilog, MATLAB, Simulink, and FPGA hardware design with hands-on experience in high-speed data transmission and real-time object detection.
-- 🚀 **Projects**: Successfully designed and integrated a 1U Cubesat Module, developed FPGA-based edge detection algorithms, and engineered a PLL-based clock recovery loop.
-- 🌐 **Collaboration**: Effective communicator and team leader with experience in coordinating mission-critical operations and stage management.
-- 📜 **Achievements**: Published patent holder for hardware-accelerated edge detection
-- 📫 **How to reach me:** [chhemanthnagnaidu@gmail.com](mailto:chhemanthnagnaidu@gmail.com)
+I'm **Hemanth Nag Chopparapu**, an Electronics and Communication Engineering (Honours) graduate from KL University, currently working as an **R&D / Product Development Engineer at KOSHIN Co., Ltd., Japan**.
 
-<h3 align="left">Find me around web🌍:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/hemanthnag31/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40">
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/chhemanthnagnaidu/" target="_blank">
-    <img src="https://github.com/santosh2407/santosh2407/assets/99958597/f0b95843-5038-4328-acef-49c6bf1fb36c" alt="Instagram" height="30" width="40">
-  </a>
-</p>
+My engineering interests span product development, electronics, embedded systems, FPGA design, satellite communication, and hardware-software integration.
 
+I enjoy solving real-world engineering problems by combining electronics, programming, simulation, and hardware development — from developing embedded monitoring systems to exploring FPGA-based architectures and communication technologies.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cadence.com/en_US/home.html" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Cadence-Logo.svg" alt="arduino" width="40" height="40"/> </a> 
-<a href="https://www.xilinx.com/products/design-tools/vivado.html" target="_blank" rel="noreferrer"> <img src="https://user-images.githubusercontent.com/3611330/51789332-126e5400-2188-11e9-808e-37c633755ddf.png" alt="vivado" width="40" height="40"/>
-  <a href="https://www.ni.com/en-in/shop/electronic-test-instrumentation/application-software-for-electronic-test-and-instrumentation-category/what-is-multisim.html" target="_blank" rel="noreferrer"> <img src="https://digilent.com/blog/wp-content/uploads/2015/01/184_multisim_app_icon_ill.png" alt="multisim" width="40" height="40"/>
-    <a href="https://eda.sw.siemens.com/en-US/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Mentor_Graphics_Logo.svg" alt="mentorgraphics" width="40" height="40"/>
-  <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> 
-      <a href="https://easyeda.com/" target="_blank" rel="noreferrer"> <img src="https://easyeda.com/images/easyeda-thumbnail.png?id=d5ed1fe5930602975df1" alt="Esayeda" width="40" height="40"/> </a> 
-      <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+---
 
+## 💼 Professional Experience
 
+### R&D / Product Development Engineer
+**KOSHIN Co., Ltd. | Japan**
 
+Working in product development and engineering, with interests and technical involvement across:
+
+- Product design, development, and engineering analysis.
+- Pump systems and performance evaluation.
+- CFD analysis and simulation using ANSYS Fluent.
+- 3D modeling and mechanical design using SolidWorks.
+- Embedded electronics and sensor-based monitoring.
+- Hardware-software integration and engineering problem-solving.
+
+**Current Engineering Focus**
+
+- Developing a real-time pump condition monitoring concept.
+- Exploring IoT-based monitoring of flow rate, vibration, motor temperature, and current.
+- Investigating predictive maintenance approaches for pump systems.
+- Exploring sensor integration and embedded platforms such as ESP32.
+
+### Technical Intern – NRSC (ISRO)
+- Worked on a PLL-based clock recovery system.
+- Explored MATLAB/Simulink modeling and simulation.
+- Gained exposure to Verilog RTL implementation and FPGA design workflows.
+
+### VLSI Design & Verification Intern – Tessolve Semiconductors
+- Exposure to VLSI design and verification methodologies.
+- Explored digital design and hardware development concepts.
+
+---
+
+## 🚀 Technical Interests
+
+- FPGA Development and RTL Design
+- VLSI Design and Digital Electronics
+- Embedded Systems and IoT
+- Satellite Communication and Telemetry
+- Pump Engineering and Product Development
+- CFD and Engineering Simulation
+- Hardware Acceleration and Image Processing
+- Electronics and PCB Design
+
+---
+
+## 🛠️ Technical Skills
+
+**HDL & Programming**
+
+![Verilog](https://img.shields.io/badge/Verilog-HDL-blue)
+![SystemVerilog](https://img.shields.io/badge/SystemVerilog-HDL-blue)
+![C](https://img.shields.io/badge/C-Programming-blue)
+![Python](https://img.shields.io/badge/Python-Programming-yellow)
+![MATLAB](https://img.shields.io/badge/MATLAB-Simulation-orange)
+![Java](https://img.shields.io/badge/Java-Programming-red)
+
+**FPGA & VLSI**
+
+![Vivado](https://img.shields.io/badge/Xilinx-Vivado-red)
+![Cadence](https://img.shields.io/badge/Cadence-Virtuoso-blue)
+![Digital Design](https://img.shields.io/badge/Digital-Design-blue)
+
+**Embedded & Electronics**
+
+![ESP32](https://img.shields.io/badge/ESP32-IoT-black)
+![Arduino](https://img.shields.io/badge/Arduino-Embedded-00979D)
+![Altium](https://img.shields.io/badge/Altium-PCB%20Design-orange)
+
+**Engineering & Simulation**
+
+![ANSYS](https://img.shields.io/badge/ANSYS-CFD-orange)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-3D%20Design-red)
+![MATLAB](https://img.shields.io/badge/MATLAB-Engineering-orange)
+
+---
+
+## 🛰️ Featured Engineering Projects
+
+### 1. KLSAT – 1U CubeSat Communication & Telemetry System
+**Satellite Communication | RF | Embedded Hardware**
+
+- Served as Communication and Telemetry Team Lead.
+- Contributed to telemetry hardware design and integration.
+- Worked on Gerber-to-PCB implementation.
+- Integrated APRS decoding using Direwolf.
+- Worked with APRS.FI ground station integration.
+- Contributed to antenna design and communication subsystem development.
+
+### 2. FPGA-Based Edge Detection
+**ZedBoard | Verilog | Image Processing**
+
+- Developed FPGA-based edge detection algorithms.
+- Explored hardware acceleration for real-time image processing.
+- Worked on digital logic implementation and FPGA development.
+- Associated with a published patent for hardware-accelerated edge detection.
+
+### 3. PLL-Based Clock Recovery System
+**NRSC – ISRO | MATLAB | Simulink | Verilog**
+
+- Explored PLL-based clock recovery architecture.
+- Developed and simulated models using MATLAB/Simulink.
+- Worked with Verilog and FPGA design workflows.
+- Studied synchronization in digital communication systems.
+
+### 4. IoT-Based Pump Condition Monitoring
+**ESP32 | Sensors | Embedded Systems**
+
+- Exploring real-time monitoring of pump operating conditions.
+- Integrating vibration, temperature, current, and flow-rate sensing concepts.
+- Investigating dry-run detection, overheating, and blockage alerts.
+- Exploring predictive maintenance using sensor data.
+
+### 5. FPGA-Based CNN Object Detection
+**FPGA | CNN | Hardware Acceleration**
+
+- Exploring hardware acceleration of convolutional neural network operations.
+- Investigating FPGA-based approaches for image processing and object detection.
+
+---
+
+## 📚 Currently Learning
+
+- SystemVerilog and UVM
+- VHDL and advanced RTL design
+- FPGA architecture and optimization
+- C programming and Data Structures & Algorithms
+- Advanced embedded system design
+- CFD analysis and mechanical product development
+
+---
+
+## 🎓 Education
+
+**B.Tech – Electronics and Communication Engineering (Honours)**  
+KL University, India | 2021–2025  
+CGPA: 9.55 / 10
+
+---
+
+## 🏆 Achievements
+
+- Published patent related to hardware-accelerated edge detection.
+- Communication and Telemetry Team Lead – KLSAT Satellite Project.
+- Technical internship experience at NRSC – ISRO.
+- Currently contributing to engineering and product development in Japan.
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hemanthnag31/)
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:chhemanthnagnaidu@gmail.com)
+
+[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram)](https://www.instagram.com/chhemanthnagnaidu/)
+
+---
+
+**Building at the intersection of electronics, software, and engineering.**
+
+*From FPGA development and satellite communication to embedded systems and product innovation.*
