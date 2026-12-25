@@ -8,6 +8,26 @@ My engineering interests span product development, electronics, embedded systems
 
 I enjoy solving real-world engineering problems by combining electronics, programming, simulation, and hardware development — from developing embedded monitoring systems to exploring FPGA-based architectures and communication technologies.
 
+
+---
+
+## 💻 Independent Software Portfolio
+
+I’m also building practical, end-to-end digital products: responsive websites, full-stack applications, and multilingual business experiences. My independent portfolio demonstrates how I approach interface design, reliable data, and customer workflows.
+
+[![Explore portfolio](https://img.shields.io/badge/Explore%20my%20software%20portfolio-203E32?style=for-the-badge&logo=firefoxbrowser&logoColor=white)](https://hemu312004.github.io/hemanth-software-portfolio/)
+
+| Project | Focus |
+| --- | --- |
+| **Kiyori Atelier** | Seven-language Kyoto experience website, booking and staff workflows |
+| **Ember Table** | Restaurant ordering, reservations and kitchen operations |
+| **Aerivel Studio** | E-commerce catalog, cart and inventory |
+| **Netflix Clone** (unofficial) | Streaming-style media discovery, profiles and watchlists |
+
+**Technologies:** HTML, CSS, JavaScript, Python, REST APIs and SQLite. These are independent portfolio applications, not commissioned client or employer work.
+
+[View live portfolio and contact me →](https://hemu312004.github.io/hemanth-software-portfolio/#contact)
+
 ---
 
 ## 💼 Professional Experience
